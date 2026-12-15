@@ -1,6 +1,6 @@
 {
   "id": "welcome-test",
-  "active": false,
+  "active": true,
   "level": "info",
   "en": "Test notice from NYC Bus Time.",
   "es": "Aviso de prueba de NYC Bus Time.",
