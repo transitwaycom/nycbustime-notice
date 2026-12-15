@@ -1,8 +1,10 @@
 {
-  "id": "welcome-test",
+  "id": "2026-12-feed-slow",
   "active": true,
-  "level": "info",
-  "en": "Test notice from NYC Bus Time.",
-  "es": "Aviso de prueba de NYC Bus Time.",
-  "link": ""
+  "level": "warning",
+  "en_title": "Bus times may be delayed",
+  "es_title": "Los horarios pueden retrasarse",
+  "en": "The MTA live feed is slow today. Arrival times can be a few minutes behind.",
+  "es": "El servicio en vivo de la MTA está lento hoy. Las llegadas pueden atrasarse unos minutos.",
+  "link": "https://www.mta.info/alerts"
 }
