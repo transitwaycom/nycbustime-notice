@@ -1,1 +1,8 @@
-Starting content
+{
+  "id": "welcome-test",
+  "active": false,
+  "level": "info",
+  "en": "Test notice from NYC Bus Time.",
+  "es": "Aviso de prueba de NYC Bus Time.",
+  "link": ""
+}
