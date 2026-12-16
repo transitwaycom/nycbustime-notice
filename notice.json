@@ -1,6 +1,6 @@
 {
   "id": "2026-12-feed-slow",
-  "active": true,
+  "active": false,
   "level": "warning",
   "en_title": "Bus times may be delayed",
   "es_title": "Los horarios pueden retrasarse",
